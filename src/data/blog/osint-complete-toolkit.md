@@ -128,7 +128,7 @@ timezone: "Asia/Karachi"
 |  | [Maigret](https://github.com/soxoj/maigret) | Profile collection 2000+ sites |
 |  | [Holehe](https://github.com/megadose/holehe) | Check if email exists |
 |  | [Blackbird](https://github.com/p1ngul1n0/blackbird) | Username search engine |
-|  | [UserSearch](https://usersearch.org/) | Find usernames across networks |
+|  | [UserSearch](https://usersearch.com/) | Professional username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid. |
 | **Social Media Monitoring** | [Hootsuite](https://hootsuite.com/) | Social media management |
 |  | [Buffer](https://buffer.com/) | Social media scheduling |
 |  | [Brandwatch](https://www.brandwatch.com/) | Social listening & analytics |
